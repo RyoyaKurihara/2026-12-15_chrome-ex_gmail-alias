@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Gmailエイリアス生成",
+  "version": "0.1.0",
+  "description": "登録したGmailからエイリアスを生成し、ワンクリックでコピーします。",
+  "minimum_chrome_version": "116",
+
+  "permissions": ["storage", "contextMenus", "offscreen", "activeTab"],
+
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+
+  "action": {
+    "default_title": "Gmailエイリアス",
+    "default_popup": "popup.html"
+  },
+
+  "options_page": "options.html"
+}
