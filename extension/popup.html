@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Gmailエイリアス</h1>
+
+  <!-- Gmail未登録のとき -->
+  <section id="setup" hidden>
+    <p>まずはGmailアドレスを登録してください。</p>
+    <button id="open-options-setup">設定を開く</button>
+  </section>
+
+  <!-- Gmail登録済みのとき -->
+  <section id="main" hidden>
+    <div id="alias" class="alias"></div>
+    <div class="buttons">
+      <button id="copy" class="primary">コピー</button>
+      <button id="regenerate">再生成</button>
+    </div>
+
+    <h2>履歴</h2>
+    <ul id="history"></ul>
+    <p id="empty" class="muted">まだ履歴はありません</p>
+  </section>
+
+  <footer>
+    <a href="#" id="open-options">⚙ 設定</a>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
