@@ -5,7 +5,7 @@
   "description": "登録したGmailからエイリアスを生成し、ワンクリックでコピーします。",
   "minimum_chrome_version": "116",
 
-  "permissions": ["storage", "contextMenus", "offscreen", "activeTab"],
+  "permissions": ["storage", "contextMenus", "offscreen", "activeTab", "clipboardWrite"],
 
   "background": {
     "service_worker": "background.js",

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Gmailエイリアス生成 - 設定</title>
+  <style>
+    body { font-family: -apple-system, sans-serif; max-width: 480px; margin: 40px auto; padding: 0 16px; }
+    input { width: 100%; padding: 8px; font-size: 14px; box-sizing: border-box; }
+    button { margin-top: 12px; padding: 8px 16px; cursor: pointer; }
+    #message { margin-top: 8px; min-height: 1.2em; }
+    .ok { color: green; } .error { color: crimson; }
+    hr { margin: 32px 0; }
+  </style>
+</head>
+<body>
+  <h1>設定</h1>
+
+  <label for="email">エイリアスの元になるGmailアドレス</label>
+  <input id="email" type="email" placeholder="example@gmail.com">
+  <button id="save">保存</button>
+  <p id="message"></p>
+
+  <hr>
+
+  <h2>履歴</h2>
+  <p>保存されている履歴: <span id="count">0</span> 件</p>
+  <button id="clear">履歴をすべて削除</button>
+
+  <!-- type="module" にすると import が使える -->
+  <script type="module" src="options.js"></script>
+</body>
+</html>
